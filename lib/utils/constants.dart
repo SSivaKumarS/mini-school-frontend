@@ -3,11 +3,13 @@ import 'package:flutter/material.dart';
 class AppConstants {
   static const String appName = 'Mini School Management';
 
-  // Override during deployment:
+  // Production backend URL
+  // You can override during deployment:
   // flutter build web --dart-define=API_BASE_URL=https://your-api.onrender.com/api
+
   static const String apiBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://localhost:5000/api',
+    defaultValue: 'https://mini-school-backend.onrender.com/api',
   );
 
   static const List<String> locations = [
@@ -19,7 +21,12 @@ class AppConstants {
     'Jaipur',
   ];
 
-  static const List<String> boards = ['All Boards', 'CBSE', 'ICSE', 'State'];
+  static const List<String> boards = [
+    'All Boards',
+    'CBSE',
+    'ICSE',
+    'State',
+  ];
 }
 
 class AppColors {
